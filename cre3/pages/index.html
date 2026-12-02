@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Learning World</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="world" id="world">
+  <canvas class="cloud c1" data-s="8"></canvas>
+  <canvas class="cloud c2" data-s="9"></canvas>
+  <canvas class="cloud c3" data-s="6"></canvas>
+  <canvas class="cloud c4" data-s="7"></canvas>
+
+  <main class="content">
+    <div class="cubewrap" aria-hidden="true">
+      <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><i class="spark s4"></i>
+      <canvas id="cube"></canvas>
+    </div>
+
+    <h1 class="title"><span>Learning</span> <span>World</span></h1>
+
+    <div class="sub-row"><p class="sub">Choose a module to begin your adventure!</p></div>
+
+    <div class="modules" id="modules" role="group" aria-label="Modules">
+      <i class="spark l1" aria-hidden="true"></i><i class="spark l2" aria-hidden="true"></i>
+      <i class="spark r1" aria-hidden="true"></i><i class="spark r2" aria-hidden="true"></i>
+      <button class="module" type="button" data-icon="book" data-id="1" aria-pressed="false"><canvas class="icon" aria-hidden="true"></canvas><span class="label">Module 1</span></button>
+      <button class="module" type="button" data-icon="pickaxe" data-id="6" aria-pressed="false"><canvas class="icon" aria-hidden="true"></canvas><span class="label">Module 6</span></button>
+      <button class="module" type="button" data-icon="diamond" data-id="7" aria-pressed="false"><canvas class="icon" aria-hidden="true"></canvas><span class="label">Module 7</span></button>
+    </div>
+
+    <section class="quest" id="quest" hidden aria-live="polite">
+      <p id="questText"></p>
+      <div class="xp"><i id="xpFill"></i></div>
+    </section>
+  </main>
+
+  <canvas id="ground" aria-hidden="true"></canvas>
+  <canvas class="prop mascot" id="mascot" aria-hidden="true"></canvas>
+  <canvas class="prop chest" id="chest" aria-hidden="true"></canvas>
+  <canvas class="prop torch" id="torch" aria-hidden="true"></canvas>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

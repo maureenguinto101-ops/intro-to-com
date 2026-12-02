@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Module 6</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
+<link rel="stylesheet" href="mod6.css">
+</head>
+<body>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<div class="world">
+  <main class="content">
+    <header class="plaque">
+      <i class="spark a" aria-hidden="true"></i><i class="spark b" aria-hidden="true"></i>
+      <i class="spark c" aria-hidden="true"></i><i class="spark d" aria-hidden="true"></i>
+      <canvas class="side l tnt-art" aria-hidden="true"></canvas>
+      <div class="slab"><h1 class="title"><span>Module</span> <span class="six">6</span></h1></div>
+      <canvas class="side r tnt-art" aria-hidden="true"></canvas>
+    </header>
+
+    <section class="board" aria-label="TNT boxes">
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <div class="bar">
+      <span class="count" id="count" aria-live="polite">Opened 0 of 50</span>
+      <button class="btn" id="reset" type="button">Reset board</button>
+    </div>
+  </main>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="dialog" id="dialog" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="x" id="mClose" type="button" aria-label="Close">X</button>
+    <h2 id="mTitle"></h2>
+    <p class="qtext" id="mBody"></p>
+    <div class="mid" id="mMid"><button class="btn go" id="mAction" type="button"></button></div>
+    <div class="answer" id="mAnswer" hidden>
+      <span class="tag">Answer</span>
+      <p id="mAnsText"></p>
+    </div>
+  </div>
+</div>
+
+<script src="mod6.js"></script>
+<a href="index.html" 
+  style=
+  "position:fixed;
+  top:12px;
+  left:12px;
+  z-index:60;
+  padding:10px 14px;
+  background:#8d8d8d;
+  color:#fff;
+  font:12px 'Press Start 2P',monospace;
+  text-decoration:
+  none;box-shadow:0 0 0 3px #171717;">← Home</a>
+
+</body>
+</html>
